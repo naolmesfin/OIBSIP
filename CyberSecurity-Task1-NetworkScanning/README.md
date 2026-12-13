@@ -4,7 +4,7 @@
 **Intern:** Naol Mesfin  
 **Tool:** Nmap 7.94SVN  
 **Operating System:** Ubuntu Linux (VirtualBox VM)  
-**Target IP:** `10.0.2.15`
+**Targets:** `10.0.2.15` (original VM scan) and `127.0.0.1` (additional localhost service-detection scan)
 
 ## 1. Introduction
 
@@ -29,9 +29,8 @@ The objectives of this task are to:
 | Operating System | Ubuntu Linux |
 | Virtualization | Oracle VirtualBox |
 | Scanner | Nmap 7.94SVN |
-| Target | Local Ubuntu VM |
-| Target IP | 10.0.2.15 |
-
+| Target | Local Ubuntu VM and localhost |
+| Scan targets | 10.0.2.15 and 127.0.0.1 |
 ### Nmap Installation
 
 On Ubuntu, Nmap can be installed using:

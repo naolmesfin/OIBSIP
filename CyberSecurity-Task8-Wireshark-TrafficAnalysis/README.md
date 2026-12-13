@@ -65,7 +65,7 @@ Screenshots of the Wireshark analysis are included in this repository:
 3. `03_http_get_request.png`
 4. `04_tls_client_hello.png`
 5. `05_tls_server_hello.png`
-6. `06_tls_application_data.png`
+6. `06_tls_application_data_.png`
 
 ## Conclusion
 This task provided practical experience in capturing and analyzing network traffic using Wireshark. It improved my understanding of DNS, TCP, HTTP, and TLS protocols and demonstrated how network traffic analysis supports network security monitoring and troubleshooting.
