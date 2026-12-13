@@ -1,0 +1,10 @@
+# Nmap 7.94SVN scan initiated Sun Dec 13 15:35:39 2026 as: nmap -sV --open -oN /home/vboxuser/nmap_results.txt 127.0.0.1
+Nmap scan report for localhost.localdomain (127.0.0.1)
+Host is up (0.00026s latency).
+Not shown: 998 closed tcp ports (conn-refused)
+PORT     STATE SERVICE VERSION
+631/tcp  open  ipp     CUPS 2.4
+5000/tcp open  http    SimpleHTTPServer 0.6 (Python 3.12.3)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun Dec 13 15:35:46 2026 -- 1 IP address (1 host up) scanned in 6.66 seconds
